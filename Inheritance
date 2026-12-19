@@ -1,0 +1,98 @@
+Single Level:- 
+There will be single parent and child. Parent properties inherits to child.
+Ex: - Father and son 
+class Father:
+    def job(self):
+        print("I can do job") 
+
+class Son(Father):
+    def play(self): 
+        print("I can play cricket") 
+        
+ob = Son() 
+ob.job()  
+---------------------------------------------------
+Multiple :- 
+EXAMPLE :- Father , Mother , Son 
+class Father:
+    def job(self):
+        print("I can do job")
+
+class Mother:
+    def cook(self):
+        print("I can cook") 
+      
+class Son(Father,Mother):
+    def play(self):
+        print("I can play cricket") 
+
+ob = Son()
+ob.job()
+ob.cook()
+ob.play() 
+--------------------------------------------------------
+Multilevel:-
+EXAMPLE :- grandfather , father ,son 
+class GrandFather:
+    def farm(self):
+        print("I can do farm") 
+
+class Father(GrandFather): 
+    def job(self):
+        print("I can do job") 
+
+class Son(Father):
+    def play(self): 
+        print("I can play cricket") 
+        
+ob = Son() 
+ob.job()  
+ob.play()
+ob.farm() 
+
+--------------------------------------
+hierarchical inheritance:- 
+class Animal:
+    def eat(self):
+        print("This Animal eats food....") 
+        
+class Dog(Animal):
+    def sound(self):
+        print("Dog will bark....") 
+
+class Cat(Animal):
+    def sound(self):
+        print("Cat will meow....") 
+        
+class Lion(Animal): 
+    def sound(self):
+        print("Lion will Roar") 
+
+myLion = Lion() 
+myLion.sound() 
+
+myCat = Cat()
+myCat.sound()
+
+-----------------------------------------------------------------------------------
+Hybrid Inheritance :- 
+# multilevel 
+class Employee:
+    def emp(self):
+        print("i am employee")
+
+class developers(Employee):
+    def dev(self):
+        print('i am developer') 
+
+class Tester(Employee):
+    def test(self):
+        print('i am tester') 
+
+class operations(Employee): 
+    def ops(self):
+        print("i do ops ")  
+
+class SeniorManager(developers,Tester,operations): 
+    def sm(self):
+        print("iam senior manager") 
