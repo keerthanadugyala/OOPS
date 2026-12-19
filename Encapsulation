@@ -1,0 +1,24 @@
+# Encapusulation:- 
+Binding of data(variables) and methods into single unit is known as Encapuslation.
+Binding means to provide security. 
+How do we provide security???
+ We provide security by using access modifiers 
+        1)public
+        2)protected (_)
+        3)private (__) 
+Data Mangling :- To access the private Properites we use the concept of data mangling.
+  # Syntax to access private Properites :-  object._className__MethodName 
+class Father:
+    def _land(self):  # protected 
+        print("This is our land of 10 acers") 
+    def __farmhouse(self): # private 
+        print("This is my farmhouse ") 
+
+class Son(Father):
+    def play(self):
+        print("I will play") 
+        
+mySon = Son() 
+mySon._land()  # protected :- it will access 
+mySon.__farmhouse()  # private :- it wont access   
+mySon._Father__farmhouse()  # Data mangling concept 
